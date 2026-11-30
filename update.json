@@ -8,7 +8,7 @@
     {
       "version": "2.1",
       "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V2.1/Thundertest.zip",
-      "sha256": "l",
+      "sha256": "sha256:f457a117ce9214ecac138ff28f12b9595cd096c362d4088e923c69ba10f57204",
       "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V2.1",
       "changelog": "Thunder OS 2.1\n\nSystem\n• Improved overall system stability and fluidity, with smoother app launch and switching animations.\n• Optimized memory management to keep more apps alive in the background.\n• Fixed an issue where the phone could restart unexpectedly after waking from deep sleep.\n\nNetwork & calls\n• Improved dual-SIM VoLTE registration for Jazz and Ufone, and fixed the VoLTE icon sometimes disappearing after a restart.\n• Improved Wi-Fi reconnection speed after leaving sleep mode.\n\nSettings\n• Redesigned Settings with a new flat, card-based look, new icons and iOS-style switches.\n• Added Software update page with download, pause and resume.\n\nBattery\n• Improved standby power consumption and battery usage statistics accuracy.\n• Fixed the charging percentage occasionally showing an incorrect value."
     },
