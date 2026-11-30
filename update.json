@@ -1,7 +1,7 @@
 {
   "version": "2.2",
   "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V1/Thundertest.zip",
-  "sha256": "0f21ddae99640ecb020ff22433afcc82291824122a7ef320ad098cc80f99c40e",
+  "sha256": "88f178ad15a763367a30f68210e449a44e15a74932426bc3ef5ca2d51de525e7",
   "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V1",
   "changelog": "Thunder OS 2.2\n\nWhat's new\n• New Software update experience: resumable download, scheduled install (\"Choose time\") and a local update option.\n• Update files are now verified with SHA-256 before installation, for your safety.\n• Updates are installed step by step (for example 2.0 → 2.1 → 2.2) to avoid problems when skipping versions.\n\nSystem\n• Improved system performance and reduced app launch time.\n• Optimized background app management, with better battery life during daily use.\n• Fixed an issue where some apps could freeze after switching between Wi-Fi and mobile data.\n\nDisplay & design\n• Refined animations, icons and fonts across the system.\n• Improved the status bar battery icon and added more styles.\n\nCamera\n• Improved photo processing and fixed occasional shutter delay.\n\nSecurity\n• Updated to the latest security patch.",
   "releases": [
@@ -15,7 +15,7 @@
     {
       "version": "2.2",
       "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V1/Thundertest.zip",
-      "sha256": "0f21ddae99640ecb020ff22433afcc82291824122a7ef320ad098cc80f99c40e",
+      "sha256": "88f178ad15a763367a30f68210e449a44e15a74932426bc3ef5ca2d51de525e7",
       "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V1",
       "changelog": "Thunder OS 2.2\n\nWhat's new\n• New Software update experience: resumable download, scheduled install (\"Choose time\") and a local update option.\n• Update files are now verified with SHA-256 before installation, for your safety.\n• Updates are installed step by step (for example 2.0 → 2.1 → 2.2) to avoid problems when skipping versions.\n\nSystem\n• Improved system performance and reduced app launch time.\n• Optimized background app management, with better battery life during daily use.\n• Fixed an issue where some apps could freeze after switching between Wi-Fi and mobile data.\n\nDisplay & design\n• Refined animations, icons and fonts across the system.\n• Improved the status bar battery icon and added more styles.\n\nCamera\n• Improved photo processing and fixed occasional shutter delay.\n\nSecurity\n• Updated to the latest security patch."
     }
