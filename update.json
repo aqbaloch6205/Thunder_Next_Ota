@@ -1,25 +1,23 @@
 {
-  "version": "2.1",
-  "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V2.1/Thundertest.zip",
-  "sha256": "549eb37185da0decdf9b599c0df22de5633d4d2fe63655571b15a94b99eabcc3",
-  "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V2.1",
-  "changelog": "Test2.1",
+  "version": "2.2",
+  "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V1/Thundertest.zip",
+  "sha256": "f3afc9df2a6250c0b2c78c8aa77ab8013036e6504888e44af78d8976520c63dd",
+  "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V1",
+  "changelog": "Thunder OS 2.2\n\nWhat's new\n• New Software update experience: resumable download, scheduled install (\"Choose time\") and a local update option.\n• Update files are now verified with SHA-256 before installation, for your safety.\n• Updates are installed step by step (for example 2.0 → 2.1 → 2.2) to avoid problems when skipping versions.\n\nSystem\n• Improved system performance and reduced app launch time.\n• Optimized background app management, with better battery life during daily use.\n• Fixed an issue where some apps could freeze after switching between Wi-Fi and mobile data.\n\nDisplay & design\n• Refined animations, icons and fonts across the system.\n• Improved the status bar battery icon and added more styles.\n\nCamera\n• Improved photo processing and fixed occasional shutter delay.\n\nSecurity\n• Updated to the latest security patch.",
   "releases": [
-    {
-      "version": "1",
-      "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V1/Thundertest.zip",
-      "sha256": "f3afc9df2a6250c0b2c78c8aa77ab8013036e6504888e44af78d8976520c63dd",
-      "size": 8778531,
-      "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V1",
-      "changelog": "New test v1"
-    },
     {
       "version": "2.1",
       "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V2.1/Thundertest.zip",
       "sha256": "549eb37185da0decdf9b599c0df22de5633d4d2fe63655571b15a94b99eabcc3",
-      "size": 8778531,
       "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V2.1",
-      "changelog": "Test2.1"
+      "changelog": "Thunder OS 2.1\n\nSystem\n• Improved overall system stability and fluidity, with smoother app launch and switching animations.\n• Optimized memory management to keep more apps alive in the background.\n• Fixed an issue where the phone could restart unexpectedly after waking from deep sleep.\n\nNetwork & calls\n• Improved dual-SIM VoLTE registration for Jazz and Ufone, and fixed the VoLTE icon sometimes disappearing after a restart.\n• Improved Wi-Fi reconnection speed after leaving sleep mode.\n\nSettings\n• Redesigned Settings with a new flat, card-based look, new icons and iOS-style switches.\n• Added Software update page with download, pause and resume.\n\nBattery\n• Improved standby power consumption and battery usage statistics accuracy.\n• Fixed the charging percentage occasionally showing an incorrect value."
+    },
+    {
+      "version": "2.2",
+      "file": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/download/V1/Thundertest.zip",
+      "sha256": "f3afc9df2a6250c0b2c78c8aa77ab8013036e6504888e44af78d8976520c63dd",
+      "url": "https://github.com/aqbaloch6205/Thunder_Next_Ota/releases/tag/V1",
+      "changelog": "Thunder OS 2.2\n\nWhat's new\n• New Software update experience: resumable download, scheduled install (\"Choose time\") and a local update option.\n• Update files are now verified with SHA-256 before installation, for your safety.\n• Updates are installed step by step (for example 2.0 → 2.1 → 2.2) to avoid problems when skipping versions.\n\nSystem\n• Improved system performance and reduced app launch time.\n• Optimized background app management, with better battery life during daily use.\n• Fixed an issue where some apps could freeze after switching between Wi-Fi and mobile data.\n\nDisplay & design\n• Refined animations, icons and fonts across the system.\n• Improved the status bar battery icon and added more styles.\n\nCamera\n• Improved photo processing and fixed occasional shutter delay.\n\nSecurity\n• Updated to the latest security patch."
     }
   ]
 }
